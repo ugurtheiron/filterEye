@@ -4,6 +4,8 @@
 
 A small OpenCV experiment that runs background subtraction (MOG2, GMG, KNN), Gaussian blur and Canny edge detection on every frame of a video and shows each result in its own window next to the original frame.
 
+> **Status:** early learning experiment. The background-subtraction masks are not useful yet; see [Known limitations](#known-limitations).
+
 ## What it does
 
 - **`preprocessing.py`** defines the `Filter_eye` class: one method per filter. Each method returns its result and also stores it in the instance's `processed_images` dictionary.
